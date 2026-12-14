@@ -66,7 +66,7 @@ Press
 3. Memory status
 """;
 
-						System.out.println(optionMenu);
+					 	System.out.println(optionMenu);
 						int optionMenuChoice = input.nextInt();
 				
 						switch(optionMenuChoice){
